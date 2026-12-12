@@ -10,6 +10,12 @@ with instructions for the agent.
   topic of your choice using the Socratic method: a diagnostic, a skill map with
   levels 0-5, one question at a time, spaced review, and a final assessment.
 
+## Also available in this fork
+
+- **[Paper Tutor · 论文精读与深度教学](paper-tutor/README.md)** helps students
+  work through a paper one concept at a time, check mathematical claims with
+  Python, and build an offline HTML study guide. [Download the skill](downloads/paper-tutor.zip).
+
 ## How to use
 
 With a coding agent that supports the common `SKILL.md` format, copy the skill
